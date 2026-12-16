@@ -1,0 +1,11 @@
+Model Information:
+* title:	Bow
+* source:	https://sketchfab.com/3d-models/bow-75854aaab1ab439182ab0cc7c4923a31
+* author:	RainerWahnsinn (https://sketchfab.com/RainerWahnsinn)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Bow" (https://sketchfab.com/3d-models/bow-75854aaab1ab439182ab0cc7c4923a31) by RainerWahnsinn (https://sketchfab.com/RainerWahnsinn) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
