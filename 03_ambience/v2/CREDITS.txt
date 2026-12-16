@@ -1,0 +1,5 @@
+Quaternius, Gobkit, Kenney: CC0; original license files included.
+Music source: https://opengameart.org/content/fantasy-song-pack-volume-1
+Ambience sources: https://opengameart.org/content/park-ambiences and https://opengameart.org/content/forest-ambience
+Verify audio source licenses and required attribution before public deployment.
+Fish omitted: no animated glTF/GLB supplied.
