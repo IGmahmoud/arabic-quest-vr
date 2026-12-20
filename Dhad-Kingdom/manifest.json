@@ -1,0 +1,817 @@
+[
+  {
+    "path": "01_castle/building_castle_blue.glb",
+    "animations": [],
+    "bytes": 334920,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/building_tower_a_blue.glb",
+    "animations": [],
+    "bytes": 130880,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/building_tower_b_blue.glb",
+    "animations": [],
+    "bytes": 148976,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/flag_blue.glb",
+    "animations": [],
+    "bytes": 19612,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/wall.glb",
+    "animations": [],
+    "bytes": 53620,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/wall_corner.glb",
+    "animations": [],
+    "bytes": 49548,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/wall_doorway.glb",
+    "animations": [],
+    "bytes": 71572,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/wall_archedwindow_open.glb",
+    "animations": [],
+    "bytes": 58504,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/stairs.glb",
+    "animations": [],
+    "bytes": 44084,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/banner_blue.glb",
+    "animations": [],
+    "bytes": 25004,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/banner_shield_blue.glb",
+    "animations": [],
+    "bytes": 55000,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/torch.glb",
+    "animations": [],
+    "bytes": 28940,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "01_castle/torch_lit.glb",
+    "animations": [],
+    "bytes": 30200,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "02_village/building_home_a_blue.glb",
+    "animations": [],
+    "bytes": 72552,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "02_village/building_home_b_blue.glb",
+    "animations": [],
+    "bytes": 99324,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "02_village/building_market_blue.glb",
+    "animations": [],
+    "bytes": 169368,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "02_village/building_watermill_blue.glb",
+    "animations": [],
+    "bytes": 129464,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "02_village/building_windmill_blue.glb",
+    "animations": [],
+    "bytes": 160684,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "02_village/building_well_blue.glb",
+    "animations": [],
+    "bytes": 59540,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "02_village/building_blacksmith_blue.glb",
+    "animations": [],
+    "bytes": 140252,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "02_village/building_archeryrange_blue.glb",
+    "animations": [],
+    "bytes": 219572,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "02_village/building_tavern_blue.glb",
+    "animations": [],
+    "bytes": 188056,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/tree_1_a.glb",
+    "animations": [],
+    "bytes": 67564,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/tree_1_c.glb",
+    "animations": [],
+    "bytes": 96380,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/tree_2_a.glb",
+    "animations": [],
+    "bytes": 58268,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/tree_2_d.glb",
+    "animations": [],
+    "bytes": 83000,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/tree_3_a.glb",
+    "animations": [],
+    "bytes": 79820,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/tree_3_b.glb",
+    "animations": [],
+    "bytes": 79368,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/tree_4_a.glb",
+    "animations": [],
+    "bytes": 62648,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/tree_4_c.glb",
+    "animations": [],
+    "bytes": 81220,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/bush_1_a.glb",
+    "animations": [],
+    "bytes": 52424,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/bush_2_a.glb",
+    "animations": [],
+    "bytes": 51100,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/bush_3_a.glb",
+    "animations": [],
+    "bytes": 55324,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/bush_4_a.glb",
+    "animations": [],
+    "bytes": 51100,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/grass_1_a.glb",
+    "animations": [],
+    "bytes": 52132,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/grass_1_c.glb",
+    "animations": [],
+    "bytes": 68588,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/grass_2_b.glb",
+    "animations": [],
+    "bytes": 56248,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/rock_1_c.glb",
+    "animations": [],
+    "bytes": 52964,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/rock_2_a.glb",
+    "animations": [],
+    "bytes": 50912,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/rock_3_b.glb",
+    "animations": [],
+    "bytes": 54648,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/rock_3_c.glb",
+    "animations": [],
+    "bytes": 54292,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/mountain_a_grass.glb",
+    "animations": [],
+    "bytes": 32544,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/mountain_b_grass_trees.glb",
+    "animations": [],
+    "bytes": 50372,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/mountain_c.glb",
+    "animations": [],
+    "bytes": 29892,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "03_nature/hills_a_trees.glb",
+    "animations": [],
+    "bytes": 48208,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "05_sky/cloud_small.glb",
+    "animations": [],
+    "bytes": 25288,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "05_sky/cloud_big.glb",
+    "animations": [],
+    "bytes": 32016,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/barrel_large.glb",
+    "animations": [],
+    "bytes": 44212,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/barrel_small.glb",
+    "animations": [],
+    "bytes": 33004,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/crates_stacked.glb",
+    "animations": [],
+    "bytes": 100524,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/chest_gold.glb",
+    "animations": [],
+    "bytes": 99920,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/table_medium.glb",
+    "animations": [],
+    "bytes": 34012,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/table_small.glb",
+    "animations": [],
+    "bytes": 30696,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-dungeon-pack",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/bucket_arrows.glb",
+    "animations": [],
+    "bytes": 33400,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/wheelbarrow.glb",
+    "animations": [],
+    "bytes": 36200,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/crate_open.glb",
+    "animations": [],
+    "bytes": 29236,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "08_magic/cube_blue.glb",
+    "animations": [],
+    "bytes": 38888,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/board-game-bits",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "08_magic/cube_gold.glb",
+    "animations": [],
+    "bytes": 38916,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/board-game-bits",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "09_bow/bow_a.glb",
+    "animations": [],
+    "bytes": 55884,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "09_bow/bow_a_withstring.glb",
+    "animations": [],
+    "bytes": 67668,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "09_bow/bow_b.glb",
+    "animations": [],
+    "bytes": 184480,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "09_bow/bow_b_withstring.glb",
+    "animations": [],
+    "bytes": 192864,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "09_bow/arrow_a.glb",
+    "animations": [],
+    "bytes": 22368,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "09_bow/arrow_b.glb",
+    "animations": [],
+    "bytes": 45284,
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "04_animals/biscuitpuppy.glb",
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "jump",
+      "fall",
+      "roll",
+      "crouch",
+      "sneak",
+      "crawl",
+      "climb",
+      "swim",
+      "fly",
+      "sit",
+      "lie",
+      "wave",
+      "cheer",
+      "laugh",
+      "cry",
+      "dance",
+      "talk",
+      "eat",
+      "emote",
+      "emote-yes",
+      "emote-no",
+      "attack",
+      "kick",
+      "throw",
+      "interact",
+      "hit",
+      "block",
+      "die"
+    ],
+    "bytes": 1720948,
+    "author": "Sneznyj 3D",
+    "source": "https://sneznyj.itch.io/smooth-pets-free",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "04_animals/cottonbunny.glb",
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "jump",
+      "fall",
+      "roll",
+      "crouch",
+      "sneak",
+      "crawl",
+      "climb",
+      "swim",
+      "fly",
+      "sit",
+      "lie",
+      "wave",
+      "cheer",
+      "laugh",
+      "cry",
+      "dance",
+      "talk",
+      "eat",
+      "emote",
+      "emote-yes",
+      "emote-no",
+      "attack",
+      "kick",
+      "throw",
+      "interact",
+      "hit",
+      "block",
+      "die"
+    ],
+    "bytes": 1582604,
+    "author": "Sneznyj 3D",
+    "source": "https://sneznyj.itch.io/smooth-pets-free",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "04_animals/emberfox.glb",
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "jump",
+      "fall",
+      "roll",
+      "crouch",
+      "sneak",
+      "crawl",
+      "climb",
+      "swim",
+      "fly",
+      "sit",
+      "lie",
+      "wave",
+      "cheer",
+      "laugh",
+      "cry",
+      "dance",
+      "talk",
+      "eat",
+      "emote",
+      "emote-yes",
+      "emote-no",
+      "attack",
+      "kick",
+      "throw",
+      "interact",
+      "hit",
+      "block",
+      "die"
+    ],
+    "bytes": 1738744,
+    "author": "Sneznyj 3D",
+    "source": "https://sneznyj.itch.io/smooth-pets-free",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "07_props/sign_3mstjyaez7.glb",
+    "animations": [],
+    "bytes": 67960,
+    "author": "iPoly3D",
+    "source": "https://poly.pizza/bundle/Signs-pack-NsqefMZqNu",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/sign_asegiqcqfw.glb",
+    "animations": [],
+    "bytes": 55764,
+    "author": "iPoly3D",
+    "source": "https://poly.pizza/bundle/Signs-pack-NsqefMZqNu",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/sign_epqj6rrlkz.glb",
+    "animations": [],
+    "bytes": 79812,
+    "author": "iPoly3D",
+    "source": "https://poly.pizza/bundle/Signs-pack-NsqefMZqNu",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/sign_ggbyyomvch.glb",
+    "animations": [],
+    "bytes": 22780,
+    "author": "iPoly3D",
+    "source": "https://poly.pizza/bundle/Signs-pack-NsqefMZqNu",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "07_props/sign_sprhk36gnl.glb",
+    "animations": [],
+    "bytes": 56880,
+    "author": "iPoly3D",
+    "source": "https://poly.pizza/bundle/Signs-pack-NsqefMZqNu",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "06_bridges/bridge_ori7ensb38.glb",
+    "animations": [],
+    "bytes": 115100,
+    "author": "CreativeTrio",
+    "source": "https://poly.pizza/m/orI7eNSB38",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "06_bridges/bridge_10nw136xjl.glb",
+    "animations": [
+      "Bridge-wooden-lighter|Fisher|Take 001|BaseLayer",
+      "Bridge-wooden-lighter|Fisher|Take 001|BaseLayer.001",
+      "Bridge-wooden-lighter|Fisher|Take 001|BaseLayer.002"
+    ],
+    "bytes": 190616,
+    "author": "Pixel",
+    "source": "https://poly.pizza/m/10nw136Xjl",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "04_animals/butterfly_dy7hn2xaxot.glb",
+    "animations": [],
+    "bytes": 25708,
+    "author": "jeremy",
+    "source": "https://poly.pizza/m/dy7HN2xaXOt",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "04_animals/butterfly_fv6j8xw4hvc.glb",
+    "animations": [],
+    "bytes": 309448,
+    "author": "sirkitree",
+    "source": "https://poly.pizza/m/fv6J8XW4hvC",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "08_magic/coin_zsscrcprgw.glb",
+    "animations": [],
+    "bytes": 97616,
+    "author": "Quaternius",
+    "source": "https://poly.pizza/m/zsScrcPRgW",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "08_magic/crystal_onwj2mo2vs.glb",
+    "animations": [],
+    "bytes": 17488,
+    "author": "iPoly3D",
+    "source": "https://poly.pizza/m/oNWj2mo2vS",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "08_magic/crystal_tef4okbc3a.glb",
+    "animations": [],
+    "bytes": 21620,
+    "author": "iPoly3D",
+    "source": "https://poly.pizza/m/tEF4oKBc3A",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "08_magic/crystal_wkuyn6x3ul.glb",
+    "animations": [],
+    "bytes": 9900,
+    "author": "iPoly3D",
+    "source": "https://poly.pizza/m/wkuYn6x3UL",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "08_magic/gold_ingots_3jrhagbc6t.glb",
+    "animations": [],
+    "bytes": 36696,
+    "author": "Quaternius",
+    "source": "https://poly.pizza/m/3jRhAgbc6t",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "05_sky/hot_air_balloon_7esqwxi898e.glb",
+    "animations": [],
+    "bytes": 202348,
+    "author": "Poly by Google",
+    "source": "https://poly.pizza/m/7eSQwXI898e",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "05_sky/hot_air_balloon_8azsiugp0ow.glb",
+    "animations": [],
+    "bytes": 50464,
+    "author": "Poly by Google",
+    "source": "https://poly.pizza/m/8azSIUgP0ow",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "05_sky/hot_air_balloon_bk-kucys7os.glb",
+    "animations": [],
+    "bytes": 311388,
+    "author": "Poly by Google",
+    "source": "https://poly.pizza/m/bK-kUCyS7os",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "06_bridges/small_bridge_j4ksiujynq.glb",
+    "animations": [],
+    "bytes": 72792,
+    "author": "Quaternius",
+    "source": "https://poly.pizza/m/j4KsIuJYnq",
+    "license": "CC0 1.0"
+  },
+  {
+    "path": "04_animals/butterfly_0wt0mc31qsj.glb",
+    "animations": [],
+    "bytes": 136900,
+    "author": "Hugo Gibson",
+    "source": "https://poly.pizza/m/0Wt0Mc31Qsj",
+    "license": "CC BY 4.0"
+  },
+  {
+    "path": "04_animals/sparrow.glb",
+    "animations": [
+      "Idle_A",
+      "Idle_B",
+      "Idle_C",
+      "Attack",
+      "Bounce",
+      "Clicked",
+      "Death",
+      "Eat",
+      "Fear",
+      "Fly",
+      "Hit",
+      "Jump",
+      "Roll",
+      "Run",
+      "Sit",
+      "Spin",
+      "Swim",
+      "Walk"
+    ],
+    "bytes": 352432,
+    "author": "Omabuarts Studio",
+    "source": "https://sketchfab.com/3d-models/sparrow-quirky-series-289e7db66cfa45fbbe7624b8f48f6c8c",
+    "license": "CC BY 4.0"
+  }
+]
